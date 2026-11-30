@@ -14,6 +14,6 @@ if (preg_match_all("#\.fa-(?P<name>[a-z0-9-]+):before \{#", file_get_contents($f
     foreach($matches as $match)
     {
         $name = $match['name'];
-        echo "<div class='icon-example'><i class='fa fa-${name}'></i>fa-${name}</div>";
+        echo "<div class='icon-example'><i class='fa fa-{$name}'></i>fa-{$name}</div>";
     }
 }
